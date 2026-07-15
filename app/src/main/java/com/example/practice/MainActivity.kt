@@ -21,6 +21,6 @@ class MainActivity : AppCompatActivity() {
         private fun number(){
 
         }
-
+        // Test 1줄
     }
 }
