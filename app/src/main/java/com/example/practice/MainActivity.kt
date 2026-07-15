@@ -16,6 +16,9 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        calc()
+        //TODO 어떤거하기
     }
     private class calc{
         private fun number(){
